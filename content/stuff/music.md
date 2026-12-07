@@ -1,7 +1,7 @@
 +++
 draft = false
-title = 'music - stop paying for streaming services'
-description = ""
+title = 'music'
+description = "stop paying for streaming services"
 +++
 
 all streaming services are parasites upon human creation, but perhaps most of all spotify. daniel ek literally invested $700m into an ai military startup while paying artists the lowest royalties of any streaming app... you can't make ts up. 
@@ -17,10 +17,7 @@ download the ublock origin extension
 
 consider contributing to your favourite artists on bandcamp instead!
 
-
-
-
-notes:
+    notes:
 
 this works for both mobile and pc
 
