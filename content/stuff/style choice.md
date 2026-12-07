@@ -8,7 +8,7 @@ my site's color design has been chosen for a few reasons:
 
 * my personal preference
 
-* reducing blue light and eye strain
+* reducing blue light
 
 * high-contrast design, particularly bright colors on a black background, is the accessibility standard - but can benefit even those of us without extra accessibility needs
 

@@ -14,6 +14,6 @@ anyways, stop scrolling shorts/reels/tiktok. by scrolling the moment your attent
 
     do nothing
 
-better yet, do absolutely nothing for a while. boredom is a critical part of happiness, creativity, and critical thinking. staring at the ceiling may feel like an incredible waste of time - and also be intensely unpleasant at first - but it's so helpful. doubt and self-reflection brew in that emptiness. 
+better yet, do absolutely nothing for a while. boredom is a critical part of happiness, creativity, and critical thinking. staring at the ceiling may feel like an incredible waste of time - and also be intensely unpleasant at first, apparently - but it's so helpful. doubt and self-reflection brew in that emptiness. 
 
 [1](https://neurosciencenews.com/boredom-overstimulation-neuroscience-29141/), [2](https://www.psychologytoday.com/us/blog/meaningful-connections/202602/the-hidden-cost-of-never-being-bored), [3](https://hbr.org/2025/08/you-need-to-be-bored-heres-why)

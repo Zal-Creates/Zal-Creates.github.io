@@ -1,37 +1,25 @@
 +++
 draft = false
 title = 'software'
-description = "assorted software that i personally use and endorse"
+description = "assorted software that i personally use and think more people should"
 +++
 
     pc:
-[chocolatey](https://chocolatey.org/): package manager - install 🍫 software with it
+[chocolatey](https://chocolatey.org/): package manager - install software with it
 
-🍫[darktable](https://www.darktable.org/): adobe lightroom alternative (photography post-production)
+[darktable](https://www.darktable.org/): adobe lightroom alternative (photography post-production)
 
-🍫[docker-desktop](https://www.docker.com/): containers and power user stuff
+[localsend](https://localsend.org/): local network file transfer
 
-🍫[localsend](https://localsend.org/): local network file transfer
+[godot](https://godotengine.org/): game engine
 
-🍫[godot](https://godotengine.org/): game engine
+[bitwarden](https://bitwarden.com/): password manager
 
-🍫[bitwarden](https://bitwarden.com/): password manager
+[gpg4win](https://www.gpg4win.org/): file encryption
 
-🍫[git](https://git-scm.com/): it's git lol
+[fontforge](https://fontforge.org/): make your own typeface!
 
-🍫[gpg4win](https://www.gpg4win.org/): file encryption
-
-🍫[fontforge](https://fontforge.org/): make your own font layout!
-
-🍫[keyman](https://keyman.com/): make your own keyboard layout!
-
-🍫[audacity](https://www.audacityteam.org/): audio stuff
-
-🍫[krita](https://krita.org/): photoshop for drawing
-
-🍫[gimp](https://www.gimp.org/): photoshop for editing
-
-🍫[obs-studio](https://obsproject.com/): video recording
+[keyman](https://keyman.com/): make your own keyboard layout!
 
     mobile:
 [fluffychat](https://fluffy.chat/en/): mobile client for [matrix](https://matrix.org/try-matrix/)
@@ -40,7 +28,7 @@ description = "assorted software that i personally use and endorse"
 
 [osmand](https://osmand.net/): google maps alternative
 
-[anki](https://apps.ankiweb.net/): flashcards learning tool
+[anki](https://apps.ankiweb.net/): flashcards stuff
 
 [fossify stuff](https://www.fossify.org/apps/): file manager, contacts
 

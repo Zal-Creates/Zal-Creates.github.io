@@ -35,8 +35,8 @@ if you want to live a happy, peaceful life entirely removed from the tumultuous 
 
 areligious: i find religion's current state to be harmful
 
-antitheist: i find belief in deities illogical and harmful
+antitheist*: i find the current presentations of beliefs in deities to be illogical and harmful. i'm not fundamentally opposed to illogical beliefs, technically speaking.
 
 agnostic: i acknowledge the possibility of one or more deities existing in some form
 
-atheism is typically used in reference to the abscense of belief in deities, but can also encompass the belief that no deities exist. the latter does not apply to me, so i prefer antitheist.
+atheism is typically used in reference to the abscense of belief in deities, but can also encompass the belief that no deities exist. the latter does not apply to me, so i prefer antitheist to convey the idea.
